@@ -1,0 +1,42 @@
+# ===============================
+# Python virtual environments
+# ===============================
+venv/
+env/
+.venv/
+oqs-venv/
+bin/
+include/
+lib/
+lib64/
+pyvenv.cfg
+
+# ===============================
+# Python cache / compiled files
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.*
+
+# ===============================
+# IDE / Editor files
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# OS-specific files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs and runtime files
+# ===============================
+*.log
